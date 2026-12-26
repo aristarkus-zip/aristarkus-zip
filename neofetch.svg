@@ -1,55 +1,49 @@
-<svg xmlns="http:// www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
-  <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; }
-    .prompt { fill: #3fb950; font-weight: 700; }
-    .cmd { fill: #e6edf3; }
-    .key { fill: #e87d0d; font-weight: 700; }
-    .val { fill: #c9d1d9; }
-    .dim { fill: #6e7681; }
-  </style>
-
-  <!-- Card background -->
+<svg xmlns="http://w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
   <rect width="760" height="270" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
 
-  <!-- Window dots + prompt -->
   <circle cx="24" cy="24" r="5.5" fill="#ff5f56"/>
   <circle cx="42" cy="24" r="5.5" fill="#ffbd2e"/>
   <circle cx="60" cy="24" r="5.5" fill="#27c93f"/>
-  <text x="82" y="29" class="mono" xml:space="preserve"><tspan class="prompt">aristarkus-zip@github</tspan><tspan class="dim"> ~ $ </tspan><tspan class="cmd">neofetch</tspan></text>
+  <text x="82" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#3fb950">aristarkus-zip@github</text>
+  <text x="262" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6e7681">~ $</text>
+  <text x="294" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">neofetch</text>
   <line x1="16" y1="44" x2="744" y2="44" stroke="#21262d" stroke-width="1"/>
 
-  <!-- Blender 3-arm emblem (tangent-aligned, brighter blue core) -->
   <g transform="translate(118, 156)">
-    <!-- Top angled arm -->
     <line x1="-10.9" y1="-59.2" x2="35.5" y2="-27.9" stroke="#e87d0d" stroke-width="16" stroke-linecap="round"/>
-    <!-- Middle horizontal arm -->
     <line x1="-54.0" y1="-34.5" x2="14.0" y2="-34.5" stroke="#e87d0d" stroke-width="16" stroke-linecap="round"/>
-    <!-- Lower-left diagonal arm -->
     <line x1="-58.8" y1="9.3" x2="-8.6" y2="-27.1" stroke="#e87d0d" stroke-width="16" stroke-linecap="round"/>
-    <!-- Outer orange ring -->
     <circle cx="14" cy="4" r="38.5" fill="none" stroke="#e87d0d" stroke-width="16"/>
-    <!-- Inner cutout + bright blue core -->
     <circle cx="14" cy="4" r="29" fill="#0d1117"/>
     <circle cx="14" cy="4" r="16" fill="#2f81f7"/>
   </g>
 
-  <!-- Right-side specs -->
-  <text x="235" y="76" class="mono prompt">aristarkus-zip@github</text>
-  <text x="235" y="94" class="mono dim">---------------------</text>
+  <text x="235" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#3fb950">aristarkus-zip@github</text>
+  <text x="235" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6e7681">---------------------</text>
 
-  <text x="235" y="118" class="mono" xml:space="preserve"><tspan class="key">OS:</tspan><tspan class="val">       Windows (i know its gloatware, alright?!)</tspan></text>
-  <text x="235" y="140" class="mono" xml:space="preserve"><tspan class="key">Role:</tspan><tspan class="val">     Filmmaker · EE Student · 3D Generalist</tspan></text>
-  <text x="235" y="162" class="mono" xml:space="preserve"><tspan class="key">Shell:</tspan><tspan class="val">    zsh</tspan></text>
-  <text x="235" y="184" class="mono" xml:space="preserve"><tspan class="key">Editor:</tspan><tspan class="val">   Neovim</tspan></text>
-  <text x="235" y="206" class="mono" xml:space="preserve"><tspan class="key">Focus:</tspan><tspan class="val">    Cinematography, 3D scenes &amp; circuits</tspan></text>
-  <text x="235" y="228" class="mono" xml:space="preserve"><tspan class="key">Uptime:</tspan><tspan class="val">   Still rendering...</tspan></text>
+  <text x="235" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">OS:</text>
+  <text x="318" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Windows (i know its gloatware, alright?!)</text>
 
-  <!-- Terminal color palette strip -->
+  <text x="235" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">Role:</text>
+  <text x="318" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Filmmaker · EE Student · 3D Generalist</text>
+
+  <text x="235" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">Shell:</text>
+  <text x="318" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">zsh</text>
+
+  <text x="235" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">Editor:</text>
+  <text x="318" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Neovim</text>
+
+  <text x="235" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">Focus:</text>
+  <text x="318" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Cinematography, 3D scenes &amp; circuits</text>
+
+  <text x="235" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#e87d0d">Uptime:</text>
+  <text x="318" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">Still rendering...</text>
+
   <g transform="translate(235, 244)">
-    <rect x="0"   y="0" width="24" height="10" rx="2" fill="#21262d"/>
-    <rect x="30"  y="0" width="24" height="10" rx="2" fill="#f85149"/>
-    <rect x="60"  y="0" width="24" height="10" rx="2" fill="#3fb950"/>
-    <rect x="90"  y="0" width="24" height="10" rx="2" fill="#e87d0d"/>
+    <rect x="0" y="0" width="24" height="10" rx="2" fill="#21262d"/>
+    <rect x="30" y="0" width="24" height="10" rx="2" fill="#f85149"/>
+    <rect x="60" y="0" width="24" height="10" rx="2" fill="#3fb950"/>
+    <rect x="90" y="0" width="24" height="10" rx="2" fill="#e87d0d"/>
     <rect x="120" y="0" width="24" height="10" rx="2" fill="#2f81f7"/>
     <rect x="150" y="0" width="24" height="10" rx="2" fill="#a371f7"/>
     <rect x="180" y="0" width="24" height="10" rx="2" fill="#39c5cf"/>
