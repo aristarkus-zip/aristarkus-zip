@@ -5,19 +5,10 @@
   Oh, wow you're really reading this? I'm 𝘧𝘭𝘢𝘵𝘵𝘦𝘳𝘦𝘥. Point is, I'm an electrical engineering student based in Indonesia with a background of robotics, R&D, and UI/UX. I'm also a freelance cinematographer on the side!
 </p>
 
-```text
-aristarkus-zip@github ~ \$ neofetch
-     +--------------+      aristarkus-zip@github
-    /              /|      ---------------------
-   /              / |      OS:       Windows (i know its gloatware, alright?!)
-  +--------------+  |      Role:     Filmmaker · EE Student · 3D Generalist
-  |              |  +      Shell:    zsh
-  |              | /       Editor:   Neovim
-  |              |/        Focus:    Cinematography, 3D scenes & circuits
-  +--------------+         Uptime:   Still rendering...
+<p align="center">
+  <img src="./neofetch.svg" alt="aristarkus-zip neofetch" width="100%" />
+</p>
 
-                           ███ ███ ███ ███ ███ ███ ███ ███              
-```
 ---
 
 ### Core Skillsets
