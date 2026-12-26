@@ -20,21 +20,22 @@ aristarkus-zip@github ~ \$ neofetch
 ```
 
 ### Core Skillsets
-![C++](https://shields.io)
-![Python](https://shields.io)
-![React](https://shields.io)
-![Android](https://shields.io)
-![Google Cloud](https://shields.io)
+![C++](https://shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Android](https://shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Google Cloud](https://shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white
+)
 
 ### Software I Use
-![Arduino](https://shields.io)
-![Blender](https://shields.io)
-![Figma](https://shields.io)
-![GTK](https://shields.io)
-![Photoshop](https://shields.io)
+![Arduino](https://shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![Blender](https://shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)
+![Figma](https://shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![GTK](https://shields.io/badge/GTK-7FE719?style=flat&logo=gtk&logoColor=black)
+![Photoshop](https://shields.io/badge/Photoshop-31A8FF?style=flat)
 
 ### Studying...
-![MATLAB](https://shields.io)
-![JavaScript](https://shields.io)
-![Fusion 360](https://shields.io)
-![SolidWorks](https://shields.io)
+![MATLAB](https://shields.io/badge/MATLAB-0076A8?style=flat)
+![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Fusion 360](https://shields.io/badge/Fusion%20360-FF6B00?style=flat&logo=autodesk&logoColor=white)
+![SolidWorks](https://shields.io/badge/SolidWorks-FF0000?style=flat)
