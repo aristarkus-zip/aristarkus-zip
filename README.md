@@ -18,6 +18,7 @@ aristarkus-zip@github ~ \$ neofetch
 
                            ███ ███ ███ ███ ███ ███ ███ ███              
 ```
+---
 
 ### Core Skillsets
 ![C++](https://shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
