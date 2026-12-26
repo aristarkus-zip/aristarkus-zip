@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./neofetch.svg" alt="aristarkus-zip neofetch" width="100%" />
+  <img src="neofetch.svg?raw=1" alt="aristarkus-zip neofetch" width="100%" />
 </p>
 
 ---
