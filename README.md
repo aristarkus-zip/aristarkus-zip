@@ -16,7 +16,8 @@ aristarkus-zip@github ~ \$ neofetch
   |              |/        Focus:    Cinematography, 3D scenes & circuits
   +--------------+         Uptime:   Still rendering...
 
-                           ███ ███ ███ ███ ███ ███ ███ ███
+                           ███ ███ ███ ███ ███ ███ ███ ███              
+```
 
 ### Core Skillsets
 
